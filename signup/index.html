@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign up - AI Courses</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body class="pending">
+<header class="site-header">
+  <div class="header-inner">
+    <span class="brand"><span class="brand-mark" aria-hidden="true">AI</span>LOGO</span>
+    <a class="btn btn-small btn-secondary" href="../login/" data-testid="header-login">Log in</a>
+  </div>
+</header>
+<main class="container narrow">
+  <h1 data-testid="signup-title">Create your account</h1>
+  <form id="signup-form" class="panel" data-testid="signup-form" novalidate>
+
+    <div class="field">
+      <label for="signup-fullname">Full name</label>
+      <input type="text" id="signup-fullname" name="fullname" data-testid="signup-fullname" autocomplete="name" aria-describedby="signup-fullname-hint signup-fullname-error">
+      <p class="hint" id="signup-fullname-hint" data-testid="signup-fullname-hint">2 to 50 characters. Letters, spaces, - ' . allowed. No numbers.</p>
+      <p class="error" id="signup-fullname-error" data-testid="signup-fullname-error" aria-live="polite"></p>
+    </div>
+
+    <div class="field">
+      <label for="signup-username">Username</label>
+      <input type="text" id="signup-username" name="username" data-testid="signup-username" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="signup-username-hint signup-username-error">
+      <p class="hint" id="signup-username-hint" data-testid="signup-username-hint">8 to 10 characters, no spaces. Letters, numbers and ! @ # $ % ^ &amp; * _ . allowed.</p>
+      <p class="error" id="signup-username-error" data-testid="signup-username-error" aria-live="polite"></p>
+    </div>
+
+    <div class="field">
+      <label for="signup-email">Email</label>
+      <input type="email" id="signup-email" name="email" data-testid="signup-email" autocomplete="email" spellcheck="false" aria-describedby="signup-email-error">
+      <p class="error" id="signup-email-error" data-testid="signup-email-error" aria-live="polite"></p>
+    </div>
+
+    <div class="field">
+      <label for="signup-password">Password</label>
+      <input type="password" id="signup-password" name="password" data-testid="signup-password" autocomplete="new-password" aria-describedby="signup-password-hint signup-password-error">
+      <p class="hint" id="signup-password-hint" data-testid="signup-password-hint">8 to 10 characters, no spaces. Must include an uppercase letter, a lowercase letter, a number and one of ! @ # $ % ^ &amp; *</p>
+      <p class="error" id="signup-password-error" data-testid="signup-password-error" aria-live="polite"></p>
+    </div>
+
+    <div class="field">
+      <label for="signup-confirm">Confirm password</label>
+      <input type="password" id="signup-confirm" name="confirm" data-testid="signup-confirm" autocomplete="new-password" aria-describedby="signup-confirm-error">
+      <p class="error" id="signup-confirm-error" data-testid="signup-confirm-error" aria-live="polite"></p>
+    </div>
+
+    <div class="checkrow">
+      <input type="checkbox" id="signup-terms" name="terms" data-testid="signup-terms" aria-describedby="signup-terms-error">
+      <label for="signup-terms">I accept the terms and conditions</label>
+    </div>
+    <p class="error check-error" id="signup-terms-error" data-testid="signup-terms-error" aria-live="polite"></p>
+
+    <div class="captcha">
+      <input type="checkbox" id="signup-captcha" name="captcha" data-testid="signup-captcha" aria-describedby="signup-captcha-error">
+      <label for="signup-captcha">I'm not a robot</label>
+      <small aria-hidden="true">CAPTCHA</small>
+    </div>
+    <p class="error check-error" id="signup-captcha-error" data-testid="signup-captcha-error" aria-live="polite"></p>
+
+    <button type="submit" id="signup-submit" class="btn btn-block" data-testid="signup-submit" disabled>Sign up</button>
+    <p class="hint" data-testid="signup-submit-hint">The Sign up button is greyed out and cannot be clicked until every field is valid and both boxes are ticked.</p>
+    <p class="links">Already have an account? <a href="../login/" data-testid="signup-login-link">Log in</a></p>
+  </form>
+</main>
+<noscript><p class="error-box">This app needs JavaScript.</p></noscript>
+<script src="../assets/validators.js"></script>
+<script src="../assets/app.js"></script>
+<script src="signup.js"></script>
+</body>
+</html>

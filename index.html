@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Courses</title>
+</head>
+<body>
+<p>Redirecting... <a href="signup/">Continue to Sign up</a></p>
+<script>
+(function () {
+  var logged = false;
+  try {
+    var s = JSON.parse(localStorage.getItem('aic_session'));
+    var users = JSON.parse(localStorage.getItem('aic_users')) || [];
+    logged = !!(s && users.some(function (u) { return u.id === s.userId; }));
+  } catch (e) { logged = false; }
+  location.replace(logged ? 'courses/' : 'signup/');
+}());
+</script>
+</body>
+</html>

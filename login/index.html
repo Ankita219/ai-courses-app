@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in - AI Courses</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body class="pending">
+<header class="site-header">
+  <div class="header-inner">
+    <span class="brand"><span class="brand-mark" aria-hidden="true">AI</span>LOGO</span>
+    <a class="btn btn-small btn-secondary" href="../signup/" data-testid="header-signup">Sign up</a>
+  </div>
+</header>
+<main class="container narrow">
+  <h1 data-testid="login-title">Log in</h1>
+  <form id="login-form" class="panel" data-testid="login-form" novalidate>
+    <div class="field">
+      <label for="login-username">Username</label>
+      <input type="text" id="login-username" name="username" data-testid="login-username" autocomplete="username" autocapitalize="off" spellcheck="false">
+    </div>
+    <div class="field">
+      <label for="login-password">Password</label>
+      <input type="password" id="login-password" name="password" data-testid="login-password" autocomplete="current-password">
+    </div>
+    <p class="error-box" id="login-error" data-testid="login-error" aria-live="polite"></p>
+    <button type="submit" class="btn btn-block" data-testid="login-submit">Log in</button>
+    <p class="links">New here? <a href="../signup/" data-testid="login-signup-link">Create an account</a></p>
+  </form>
+</main>
+<noscript><p class="error-box">This app needs JavaScript.</p></noscript>
+<script src="../assets/validators.js"></script>
+<script src="../assets/app.js"></script>
+<script src="login.js"></script>
+</body>
+</html>
